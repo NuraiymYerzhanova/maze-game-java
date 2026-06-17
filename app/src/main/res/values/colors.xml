@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core palette -->
+    <color name="primary_teal">#16C79A</color>
+    <color name="primary_dark">#0F0F1E</color>
+    <color name="accent_purple">#8B5CF6</color>
+
+    <!-- Backgrounds -->
+    <color name="bg_main">#0F0F1E</color>
+    <color name="bg_card">#16213E</color>
+    <color name="bg_room">#1A1A2E</color>
+
+    <!-- Button states -->
+    <color name="btn_available">#16C79A</color>
+    <color name="btn_unavailable">#0F0F1E</color>
+    <color name="btn_text_available">#0F0F1E</color>
+    <color name="btn_text_unavailable">#3A3A50</color>
+
+    <!-- Text -->
+    <color name="white">#FFFFFF</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_accent">#16C79A</color>
+
+    <!-- Legacy theme compat -->
+    <color name="colorPrimary">#0F0F1E</color>
+    <color name="colorPrimaryDark">#0F0F1E</color>
+    <color name="colorAccent">#16C79A</color>
+</resources>

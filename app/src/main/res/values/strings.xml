@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Maze Game Java</string>
+
+    <!-- Start screen -->
+    <string name="welcome_title">MAZE RUNNER</string>
+    <string name="welcome_subtitle">Navigate the rooms.\nFind the exit room to win.</string>
+    <string name="btn_start">START GAME</string>
+
+    <!-- Game screen -->
+    <string name="label_room">ROOM (%1$d, %2$d)</string>
+    <string name="label_hint">Find the exit!</string>
+    <string name="btn_left">◀ LEFT</string>
+    <string name="btn_right">RIGHT ▶</string>
+    <string name="btn_up">▲ UP</string>
+    <string name="btn_down">▼ DOWN</string>
+
+    <!-- Result screen -->
+    <string name="result_title">YOU WIN!</string>
+    <string name="result_subtitle">You reached the exit room.</string>
+    <string name="btn_restart">RESTART</string>
+    <string name="btn_back_menu">BACK TO MENU</string>
+</resources>
